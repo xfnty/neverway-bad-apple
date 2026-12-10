@@ -1,4 +1,4 @@
-![](sc.jpg)
+[![](https://youtu.be/Fng3Wvtj_-I)](https://youtu.be/Fng3Wvtj_-I)
 
 Mod for [Wayfinder][wf] that adds a custom software app to Fiona's computer that plays Bad Apple.
 
