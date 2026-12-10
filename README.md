@@ -21,6 +21,8 @@ Mod for [Wayfinder][wf] that adds a custom software app to Fiona's computer that
 
 **Optional**: create `userConfig.json` with `{"NEVERWAY_PATH":""}` if the game was installed outside of default Steam folder.
 
+**How**: (todo)
+
 **Warning**: it's sh\*t code mostly.
 
 [wf]: https://github.com/Echoviax/wayfinder
