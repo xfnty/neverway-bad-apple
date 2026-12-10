@@ -31,6 +31,7 @@ SOFTWARE_ENUM_ID = 6969
 
 SAMPLE_FPS = 10
 TARGET_WIDTH = 200
+ATLAS_SIZE = 8192
 
 USERCONFIG_PATH = Path(__file__).parent / 'userConfig.json'
 TMP_DIR = Path(__file__).parent / 'tmp'
@@ -150,7 +151,7 @@ def generate_assets():
     ATLASES_DIR.mkdir(parents=True, exist_ok=True)
 
     last_status = time()
-    atlas_width, atlas_height = 8192, 8192
+    atlas_width, atlas_height = ATLAS_SIZE, ATLAS_SIZE
     frame_width = TARGET_WIDTH
     frame_height = capture_height * (TARGET_WIDTH / capture_width)
     frames_per_atlas_width = atlas_width // frame_width

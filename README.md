@@ -15,12 +15,20 @@ Mod for [Wayfinder][wf] that adds a custom software app to Fiona's computer that
 
 **Requirements**: [Python][py], [FFmpeg][ff] in PATH, [yt-dlp][ytd] and NET 8 SDK.
 
-**Optional**: create `userConfig.json` with `{"NEVERWAY_PATH":""}` if the game was installed outside of default Steam folder.
+**Optional**: create `userConfig.json` with `{"NEVERWAY_PATH":""}` if the game was installed outside
+of default Steam folder.
 
-**How**: in short, the mod is a giant animated sprite, a .wav file and a SoftwareAsset patched into ComputerStateMachine. I probably should've used VideoPlayer. Also video frame quantization in build.py is useless, the game does that with a shader. I didn't really know what I was doing when writing this, but it works, so I'll leave like this.
+**How**: in short, the mod is a giant animated sprite, a .wav file and a SoftwareAsset patched into
+ComputerStateMachine. I probably should've used VideoPlayer. Also video frame quantization in
+build.py is useless, the game does that with a shader. I didn't really know what I was doing when
+writing this, but it works, so I'll leave like this.
 
 > [!WARNING]
-> It crashes when the game tries to render sprite from atlas texture beyond first, i.e. `MyAtlas001.qoi` because it does not get loaded. Haven't solved that one yet.
+> It crashes when the game tries to render sprite from atlas texture beyond first, i.e.
+> `MyAtlas001.qoi` because it does not get loaded. Haven't solved that one yet.
+>
+> As a workaround, you can simply increase `ATLAS_SIZE` in `build.py` so everything would fit on one
+> texture.
 
 [wf]: https://github.com/Echoviax/wayfinder
 [dl]: https://github.com/xfnty/neverway-bad-apple/releases/latest
