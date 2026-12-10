@@ -5,7 +5,7 @@ Mod for [Wayfinder][wf] that adds a custom software app to Fiona's computer that
 [Download here][dl]
 
 **Installing**:
-1. Install [Wayfinder][wf] and run it at least once so it could create all folders and unpack game files.
+1. Install [Wayfinder][wf] and run it at least once so it creates its folders and unpacks game files.
 2. [Download][dl] the archive and unpack it into the root folder of the game:
    ```
    C:\Program Files (x86)\Steam\steamapps\common\Neverway Prologue
