@@ -19,6 +19,9 @@ Mod for [Wayfinder][wf] that adds a custom software app to Fiona's computer that
 
 **How**: in short, the mod is a giant animated sprite, a .wav file and a SoftwareAsset patched into ComputerStateMachine. I probably should've used VideoPlayer. Also video frame quantization in build.py is useless, the game does that with a shader. I didn't really know what I was doing when writing this, but it works, so I'll leave like this.
 
+> [!WARNING]
+> It crashes when the game tries to render sprite from atlas texture beyond first, i.e. `MyAtlas001.qoi` because it does not get loaded. Haven't solved that one yet.
+
 [wf]: https://github.com/Echoviax/wayfinder
 [dl]: https://github.com/xfnty/neverway-bad-apple/releases/latest
 [py]: https://www.python.org/downloads
