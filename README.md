@@ -1,6 +1,8 @@
 ![](sc.jpg)
 
-Adds a custom software app to Fiona's computer that plays Bad Apple.
+Mod for [Wayfinder][wf] that adds a custom software app to Fiona's computer that plays Bad Apple.
+
+[Download here][dl]
 
 **Building**: `build.py` does everything in one go including mod installation.
 
@@ -14,6 +16,8 @@ Adds a custom software app to Fiona's computer that plays Bad Apple.
 
 **Warning**: it's sh\*t code mostly.
 
+[wf]: https://github.com/Echoviax/wayfinder
+[dl]: https://github.com/xfnty/neverway-bad-apple/releases/latest
 [py]: https://www.python.org/downloads
 [ff]: https://www.ffmpeg.org/download.html
 [ytd]: https://pypi.org/project/yt-dlp
