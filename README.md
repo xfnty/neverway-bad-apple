@@ -21,9 +21,7 @@ Mod for [Wayfinder][wf] that adds a custom software app to Fiona's computer that
 
 **Optional**: create `userConfig.json` with `{"NEVERWAY_PATH":""}` if the game was installed outside of default Steam folder.
 
-**How**: (todo)
-
-**Warning**: it's sh\*t code mostly.
+**How**: in short, the mod is a giant animated sprite, a .wav file and a SoftwareAsset patched into ComputerStateMachine. I probably should've used VideoPlayer. Also video frame quantization in build.py is useless, the game does that with a shader. It's a PoC, I didn't care about code quality.
 
 [wf]: https://github.com/Echoviax/wayfinder
 [dl]: https://github.com/xfnty/neverway-bad-apple/releases/latest
